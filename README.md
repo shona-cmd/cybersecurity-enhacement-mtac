@@ -128,3 +128,4 @@ GET /mtls/token
 
 This endpoint extracts the CN from the client certificate subject and returns a JWT for that identity (role=operator by default). Ensure the TLS terminator forwards the subject safely and only from trusted components.
 
+# cybersecurity-enhacement-mtac
