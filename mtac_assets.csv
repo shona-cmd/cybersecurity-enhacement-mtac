@@ -1,0 +1,6 @@
+Asset Name,Type,Owner,Sensitive Data?,MFA Enabled?,Risk if Lost
+Student Database Server,Hardware,ICT Team,Yes (Enrollment Records),No,High (Data Breach)
+ICT Training Laptops (10 units),Hardware,ICT Team,Yes (Project Files),Partial,Medium (Loss of Productivity)
+Wi-Fi Router,Hardware,Admin,No,N/A,Low
+Email Server (Google Workspace),Software,All Staff,Yes (Emails),Yes,High (Data Breach)
+Online Portal (Custom Web App),Software,Students/Faculty,Yes (Logins),No,Medium (Unauthorized Access)
