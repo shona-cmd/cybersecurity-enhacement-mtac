@@ -1,0 +1,4 @@
+# Code owners
+/.github/  @shona-cmd
+README.md  @shona-cmd
+dashboard.py @shona-cmd
